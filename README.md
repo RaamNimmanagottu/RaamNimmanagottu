@@ -1,7 +1,7 @@
 <h3 align="center">🚀 Senior Software Engineer | Python · FastAPI · Django · React.js · AWS</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:1E3A8A&height=200&section=header&text=Ramarao%20Nimmanagottu&fontSize=44&fontColor=ffffff&desc=Senior%20Software%20Engineer%20%40%20CGI%20%7C%20Backend%20%26%20Full-Stack&descSize=18&descAlignY=75" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:1E3A8A&height=200&section=header&text=Ramarao%20Nimmanagottu&fontSize=44&fontColor=ffffff&desc=Senior%20Software%20Engineer%20at%20CGI&descSize=20&descAlignY=72" alt="header"/>
 </p>
 
 <p align="center">
@@ -67,7 +67,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="postgresql" width="42" height="42"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="microsoftsqlserver" width="42" height="42"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="redis" width="42" height="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="amazonwebservices" width="42" height="42"/>
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="aws" width="42" height="42"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="docker" width="42" height="42"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" alt="kubernetes" width="42" height="42"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="terraform" width="42" height="42"/>
@@ -82,8 +82,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RaamNimmanagottu&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaamNimmanagottu&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RaamNimmanagottu&theme=tokyonight" alt="Profile details"/>
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RaamNimmanagottu&theme=tokyonight" alt="Stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RaamNimmanagottu&theme=tokyonight" alt="Top languages"/>
 </p>
 
 <p align="center">
