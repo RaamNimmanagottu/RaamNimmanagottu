@@ -46,6 +46,18 @@
 | 🏢 **Vendor Portal** | Centralized vendor management and workflows | Django, React.js, PostgreSQL, AWS EC2 |
 | 📄 **DocAgent** | Document management and reporting | Django, JavaScript, PostgreSQL |
 
+## 📚 Technical Articles
+
+I write practical, production-focused notes on the tools I use every day — read them in **[backend-engineering-notes](https://github.com/RaamNimmanagottu/backend-engineering-notes)**:
+
+| | | |
+|---|---|---|
+| 🐍 [Python for Backend Engineers](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/01-python-for-backend-engineers.md) | ⚡ [REST APIs with FastAPI](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/02-building-rest-apis-with-fastapi.md) | 🎸 [Django & DRF in Practice](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/03-django-rest-framework-in-practice.md) |
+| ⚛️ [React & Redux Dashboards](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/04-react-redux-dashboards.md) | ☁️ [AWS Essentials](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/05-aws-essentials-for-backend-developers.md) | 🐳 [Docker for Python Apps](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/06-docker-for-python-apps.md) |
+| ☸️ [Kubernetes Basics](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/07-kubernetes-basics-deploying-an-api.md) | 🏗️ [Terraform on AWS](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/08-terraform-infrastructure-as-code-on-aws.md) | 🔄 [CI/CD with GitHub Actions](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/09-ci-cd-pipelines-with-github-actions.md) |
+| 🌐 [Nginx & Gunicorn](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/10-serving-python-apps-with-nginx-and-gunicorn.md) | 🗄️ [PostgreSQL & SQL Server Tips](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/11-postgresql-and-sql-server-tips.md) | ⏱️ [Celery & Redis Background Jobs](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/12-background-jobs-with-celery-and-redis.md) |
+| 🧰 [Git & Postman Workflow](https://github.com/RaamNimmanagottu/backend-engineering-notes/blob/main/13-git-workflow-and-api-testing-with-postman.md) | | |
+
 ## 🧭 Motto
 
 > **Design → Build → Ship → Improve** 🔁
