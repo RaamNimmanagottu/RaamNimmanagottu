@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Ramarao Nimmanagottu 👋
 
-<!--
-**RaamNimmanagottu/RaamNimmanagottu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Software Engineer @ CGI** · Hyderabad, India
+8+ years building enterprise backend services, REST APIs and full-stack web applications with **Python, FastAPI, Django, React.js and AWS**.
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ramarao--nimmanagottu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramarao-nimmanagottu)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 What I work on
+
+- 🏭 **Retail Edge (CGI)** – IoT monitoring platform for fuel stations: FastAPI services, React.js + Recharts dashboards, AWS (EC2, S3, RDS, IAM, SNS, CloudWatch)
+- 💳 **VPay** – Vendor payment automation: invoice processing, reconciliation, background jobs with Celery + Redis
+- 🏢 **Vendor Portal** – Centralized vendor management built with Django, React.js and PostgreSQL
+- 📄 **DocAgent** – Document management and reporting application built with Django
+
+## 🛠️ Tech stack
+
+| Area | Tools |
+|------|-------|
+| **Languages** | Python, JavaScript |
+| **Backend** | FastAPI, Django, Django REST Framework, REST APIs |
+| **Frontend** | React.js, Redux, HTML5, CSS3, Bootstrap |
+| **Cloud** | AWS – EC2, S3, RDS, IAM, SNS, CloudWatch |
+| **DevOps** | Docker, Kubernetes, Terraform, CI/CD, Nginx, Gunicorn |
+| **Data & Async** | PostgreSQL, MS SQL Server, Celery, Redis |
+| **Tools** | Git, GitHub, Postman |
+
+## 📫 Let's connect
+
+I'm open to new opportunities and always happy to talk about backend engineering, APIs and cloud.
+Reach me on [LinkedIn](https://www.linkedin.com/in/ramarao-nimmanagottu).
