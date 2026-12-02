@@ -1,32 +1,95 @@
-# Hi, I'm Ramarao Nimmanagottu 👋
+<h3 align="center">🚀 Senior Software Engineer | Python · FastAPI · Django · React.js · AWS</h3>
 
-**Senior Software Engineer @ CGI** · Hyderabad, India
-8+ years building enterprise backend services, REST APIs and full-stack web applications with **Python, FastAPI, Django, React.js and AWS**.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:1E3A8A&height=200&section=header&text=Ramarao%20Nimmanagottu&fontSize=44&fontColor=ffffff&desc=Senior%20Software%20Engineer%20%40%20CGI%20%7C%20Backend%20%26%20Full-Stack&descSize=18&descAlignY=75" alt="header"/>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ramarao--nimmanagottu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramarao-nimmanagottu)
+<p align="center">
+  <a href="https://www.linkedin.com/in/ramarao-nimmanagottu"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Experience-8%2B%20Years-success?style=for-the-badge" alt="Experience"/>
+  <img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-orange?style=for-the-badge" alt="Location"/>
+  <img src="https://komarev.com/ghpvc/?username=RaamNimmanagottu&color=blueviolet&style=for-the-badge" alt="Profile views"/>
+</p>
 
 ---
 
-## 🚀 What I work on
+## 🏅 Core Skills
 
-- 🏭 **Retail Edge (CGI)** – IoT monitoring platform for fuel stations: FastAPI services, React.js + Recharts dashboards, AWS (EC2, S3, RDS, IAM, SNS, CloudWatch)
-- 💳 **VPay** – Vendor payment automation: invoice processing, reconciliation, background jobs with Celery + Redis
-- 🏢 **Vendor Portal** – Centralized vendor management built with Django, React.js and PostgreSQL
-- 📄 **DocAgent** – Document management and reporting application built with Django
+<p align="center">
+  <img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Backend-Django%20REST-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Frontend-React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Containers-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IaC-Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Async-Celery%20%2B%20Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+</p>
 
-## 🛠️ Tech stack
+---
 
-| Area | Tools |
-|------|-------|
-| **Languages** | Python, JavaScript |
-| **Backend** | FastAPI, Django, Django REST Framework, REST APIs |
-| **Frontend** | React.js, Redux, HTML5, CSS3, Bootstrap |
-| **Cloud** | AWS – EC2, S3, RDS, IAM, SNS, CloudWatch |
-| **DevOps** | Docker, Kubernetes, Terraform, CI/CD, Nginx, Gunicorn |
-| **Data & Async** | PostgreSQL, MS SQL Server, Celery, Redis |
-| **Tools** | Git, GitHub, Postman |
+## 💡 About Me
 
-## 📫 Let's connect
+- 💼 **Senior Software Engineer at CGI** with 8+ years in enterprise application development
+- ⚡ Build backend services and RESTful APIs with **Python, FastAPI, Django & DRF**
+- 🎨 Create responsive web apps and dashboards with **React.js, Redux & Recharts**
+- ☁️ Deploy and monitor on **AWS** – EC2, S3, RDS, IAM, SNS, CloudWatch
+- 🔄 Background processing with **Celery & Redis**; containers with **Docker & Kubernetes**
+- 🤝 Open to new opportunities and collaborations
 
-I'm open to new opportunities and always happy to talk about backend engineering, APIs and cloud.
-Reach me on [LinkedIn](https://www.linkedin.com/in/ramarao-nimmanagottu).
+## 🚀 Featured Work
+
+| Project | What it does | Stack |
+|---------|--------------|-------|
+| 🏭 **Retail Edge** (CGI) | IoT monitoring platform for fuel stations with real-time dashboards | FastAPI, React.js, Recharts, AWS |
+| 💳 **VPay** | Vendor payment automation – invoices, reconciliation, payments | Django REST, React.js, Celery, Redis, MS SQL |
+| 🏢 **Vendor Portal** | Centralized vendor management and workflows | Django, React.js, PostgreSQL, AWS EC2 |
+| 📄 **DocAgent** | Document management and reporting | Django, JavaScript, PostgreSQL |
+
+## 🧭 Motto
+
+> **Design → Build → Ship → Improve** 🔁
+
+---
+
+## 🛠️ Languages & Tools
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="fastapi" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="django" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" alt="redux" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html5" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css3" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="postgresql" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="microsoftsqlserver" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="redis" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="amazonwebservices" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="docker" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" alt="kubernetes" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="terraform" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="nginx" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="postman" width="42" height="42"/>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RaamNimmanagottu&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaamNimmanagottu&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=RaamNimmanagottu&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:0A66C2&height=100&section=footer" alt="footer"/>
+</p>
